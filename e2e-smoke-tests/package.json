@@ -1,0 +1,19 @@
+{
+  "name": "e2e-smoke-tests",
+  "version": "1.0.0",
+  "scripts": {
+    "test": "playwright test",
+    "test:admin": "playwright test tests/specs/admin/",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "report": "playwright show-report",
+    "pipeline": "npx ts-node agents/pipeline.ts"
+  },
+  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@playwright/test": "^1.44.0",
+    "@types/node": "^20.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.4.0"
+  }
+}
